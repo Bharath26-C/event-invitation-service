@@ -4,7 +4,7 @@ from fastapi_mail import FastMail
 from fastapi_mail import MessageSchema
 
 from app.schemas import EventEmailRequest
-from app.templates import EVENT_TEMPLATES
+from app.templates import EMAIL_TEMPLATES
 from app.email_config import conf
 from app.utils import get_missing_fields
 
@@ -25,7 +25,7 @@ def get_event_types():
 
     return {
         "supported_event_types":
-        list(EVENT_TEMPLATES.keys())
+        list(EMAIL_TEMPLATES.keys())
     }
 
 
@@ -34,7 +34,7 @@ async def send_invite(
     request: EventEmailRequest
 ):
 
-    template = EVENT_TEMPLATES.get(
+    template = EMAIL_TEMPLATES.get(
         request.event_type
     )
 
