@@ -40,10 +40,8 @@ A FastAPI-based email notification service that sends different types of emails 
 
 ### Event Notifications
 
-- Birthday Invitation
 - Meeting Invitation
 - Webinar Invitation
-- Wedding Invitation
 - Event Invitation
 - Event Reminder
 - Event Updated
